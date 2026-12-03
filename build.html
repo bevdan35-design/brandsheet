@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head>
+<title>Build your brand kit — BrandSheet</title>
+<meta name="description" content="Build a free one-page brand kit: logo, colors, fonts and voice, with accessibility checks." />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="theme-color" content="#0B0B0C" />
+<link rel="icon" href="assets/brandsheet-mark.svg" type="image/svg+xml" />
+<meta property="og:title" content="BrandSheet — Your whole brand on one page (free)" />
+<meta property="og:description" content="Free brand kit builder for small businesses. Colors, fonts, logo, voice — checked for accessibility and ready to share. No sign-up." />
+<meta property="og:image" content="https://bevdan35-design.github.io/brandsheet/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://bevdan35-design.github.io/brandsheet/assets/og-image.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" crossorigin="anonymous" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" />
+<link rel="stylesheet" href="css/app.css" />
+<link rel="stylesheet" href="css/sheet.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="./"><img src="assets/brandsheet-mark.svg" alt="" width="32" height="32" />BrandSheet</a>
+  <span class="muted" id="savestate" aria-live="polite" style="font-size:13px">Autosaves on this device</span>
+</div></header>
+
+<main id="main" class="builder" data-view="edit">
+  <div class="mobile-tabs" role="tablist" aria-label="View">
+    <button role="tab" id="tab-edit" aria-selected="true">Edit</button>
+    <button role="tab" id="tab-preview" aria-selected="false">Preview</button>
+  </div>
+  <div class="panel-wrap">
+    <nav aria-label="Builder steps"><ol class="stepper" id="stepper"></ol></nav>
+    <div class="progress" aria-hidden="true"><i id="progress"></i></div>
+    <section class="card panel" id="panel" aria-live="off"></section>
+  </div>
+  <aside class="preview" aria-label="Live preview">
+    <div class="ph"><span>Live preview</span><span id="pvnote">Updates as you type</span></div>
+    <div class="sheet-fit" id="preview"></div>
+  </aside>
+</main>
+<div id="print-root"></div>
+<dialog id="confirm-reset"><form method="dialog">
+  <h3>Start over?</h3><p>This clears the kit saved on this device. Export a JSON copy first if you might want it back.</p>
+  <div class="navrow"><button class="btn" value="cancel">Cancel</button><button class="btn btn-gold" value="ok">Clear kit</button></div>
+</form></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="vendor/lz-string.min.js"></script>
+<script src="vendor/html-to-image.js"></script>
+<script type="module" src="js/build.js"></script>
+</body></html>

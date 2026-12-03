@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head>
+<title>BrandSheet — Your whole brand on one page (free)</title>
+<meta name="description" content="Free brand kit builder for small businesses. Colors, fonts, logo, voice — checked for accessibility and ready to share. No sign-up." />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="theme-color" content="#0B0B0C" />
+<link rel="icon" href="assets/brandsheet-mark.svg" type="image/svg+xml" />
+<meta property="og:title" content="BrandSheet — Your whole brand on one page (free)" />
+<meta property="og:description" content="Free brand kit builder for small businesses. Colors, fonts, logo, voice — checked for accessibility and ready to share. No sign-up." />
+<meta property="og:image" content="https://bevdan35-design.github.io/brandsheet/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://bevdan35-design.github.io/brandsheet/assets/og-image.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" crossorigin="anonymous" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" />
+<link rel="stylesheet" href="css/app.css" />
+<link rel="stylesheet" href="css/sheet.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="./"><img src="assets/brandsheet-mark.svg" alt="" width="32" height="32" />BrandSheet</a>
+  <a class="btn btn-gold btn-sm" href="build.html">Build my kit</a>
+</div></header>
+
+<main id="main">
+  <section class="hero wrap">
+    <h1>Your whole brand. <span class="gold">One page.</span></h1>
+    <p class="lead">Build a free brand kit for your small business — colors, fonts, logo and voice — checked for accessibility and ready to send to your printer, designer or VA. No sign-up.</p>
+    <a class="btn btn-gold" href="build.html">Build my brand kit</a>
+    <div class="hairline" aria-hidden="true"></div>
+  </section>
+
+  <section class="wrap" aria-labelledby="how">
+    <h2 id="how" class="sr-only">How it works</h2>
+    <div class="steps">
+      <div class="card"><span>1</span><h3>Define</h3><p>Name, logo, five colors, a font pairing and how you sound. About ten minutes.</p></div>
+      <div class="card"><span>2</span><h3>Check</h3><p>Every color pair is tested against WCAG contrast rules, with one-click fixes for the ones that fail.</p></div>
+      <div class="card"><span>3</span><h3>Share</h3><p>Download a PNG or PDF, copy design tokens, or send a link anyone can open.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap example" aria-labelledby="ex">
+    <h2 id="ex" class="sr-only">Example brand sheet</h2>
+    <p class="label">Example: Juniper &amp; Rye Bakery (fictional)</p>
+    <div class="sheet-fit" id="example"></div>
+  </section>
+
+  <section class="wrap why">
+    <div class="card">
+      <h2 style="font-size:28px">Why one page?</h2>
+      <p>Most small businesses don't have brand guidelines anyone actually uses — so the logo gets stretched, the colors drift, and every flyer looks a little different. A single sheet you can hand to a printer, a nephew doing your Instagram or a sign shop fixes most of that.</p>
+    </div>
+    <div class="card">
+      <h3>What you get</h3>
+      <ul>
+        <li>Logo on light &amp; dark with clear-space rules (upload yours or generate a wordmark)</li>
+        <li>Five-color palette with HEX, RGB, HSL and approximate CMYK</li>
+        <li>Contrast checks with suggested fixes</li>
+        <li>A free Google Fonts pairing and type scale</li>
+        <li>Voice guide with sample headline, caption and sign-off</li>
+        <li>Business card, social post and storefront previews</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap faq" aria-labelledby="faq">
+    <h2 id="faq" style="font-size:32px">Questions</h2>
+    <details><summary>Is it free?</summary><p>Yes. No account, no trial, no card.</p></details>
+    <details><summary>Where is my data?</summary><p>Only in your browser (localStorage on this device). Nothing is uploaded to a server. Share links carry the kit inside the link itself.</p></details>
+    <details><summary>Can I edit later?</summary><p>Yes — it autosaves on this device. To move it to another device, use the share link or the JSON export.</p></details>
+    <details><summary>Does the share link include my uploaded logo?</summary><p>No — uploaded images are too big for a link. Generated wordmarks are included. Send your logo file alongside the link, or use the PNG/PDF export, which includes it.</p></details>
+    <details><summary>Are the fonts free to use?</summary><p>Every pairing uses fonts from Google Fonts, which are free for commercial use under open licenses.</p></details>
+  </section>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <span>Made by <a href="mailto:blacktitaniumstudios323@gmail.com">Black Titanium Studios</a> — a family-rooted creative studio for small businesses.</span>
+  <span class="muted">Free. No sign-up. Your kit stays in your browser.</span>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="vendor/lz-string.min.js"></script>
+<script type="module" src="js/landing.js"></script>
+</body></html>

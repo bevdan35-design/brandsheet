@@ -1,0 +1,56 @@
+/* Brand sheet — rendered in the USER'S brand. Fixed 816px (US Letter @96dpi). */
+.bs-sheet{width:816px;box-sizing:border-box;padding:44px 48px 28px;border-radius:6px;font-size:13px;line-height:1.45;position:relative}
+.bs-sheet *{box-sizing:border-box}
+.bs-sheet h1{font-size:44px;line-height:1.02;margin:6px 0 8px;letter-spacing:-.01em}
+.bs-sheet h1,.bs-sheet h2,.bs-sheet h3{color:inherit}
+.bs-sheet h2{font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin:0 0 12px;opacity:.9}
+.bs-sheet section{margin-top:26px;padding-top:20px;border-top:1px solid color-mix(in srgb,currentColor 16%,transparent)}
+.bs-head{display:grid;grid-template-columns:1fr 330px;gap:28px;align-items:start}
+.bs-kicker{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;margin:0;opacity:.85}
+.bs-tagline{font-size:16px;margin:0 0 8px;opacity:.9}
+.bs-what,.bs-who{margin:0 0 4px;font-size:12.5px}
+.bs-logos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bs-logo{margin:0;height:130px;border-radius:8px;display:flex;align-items:center;justify-content:center;padding:14px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.bs-clear{width:100%;height:100%;border:1px dashed rgba(0,0,0,.25);border-radius:4px;display:flex;align-items:center;justify-content:center;padding:10px}
+.bs-clear svg,.bs-clear img{max-width:100%;max-height:100%;display:block}
+.bs-logos figcaption{grid-column:1/-1;font-size:10px;opacity:.8}
+.bs-swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.bs-swatch{border-radius:8px;overflow:hidden;background:#fff;color:#1b1b1b;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.bs-chip{height:72px;padding:8px 10px;font-size:16px;font-weight:600}
+.bs-swmeta{padding:8px 10px 10px;display:flex;flex-direction:column;gap:1px;font-size:10.5px}
+.bs-swmeta strong{font-size:12px}.bs-swmeta code{font-size:11.5px;font-weight:600;font-family:ui-monospace,Menlo,monospace}
+.bs-swmeta small{color:#444}.bs-swmeta em{font-style:normal;color:#444;margin-top:3px;min-height:28px}
+.bs-badges{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.bs-badge{font-size:9.5px;padding:2px 6px;border-radius:999px;font-weight:600;white-space:nowrap}
+.bs-note{font-size:10.5px;opacity:.8;margin:8px 0 0}
+.bs-cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.bs-fontnames{margin:0 0 10px}.bs-fontnames span{opacity:.75;font-size:11px}
+.bs-spec{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.bs-scale{font-size:11px;opacity:.8}
+.bs-btn{display:inline-block;padding:8px 16px;border-radius:6px;font-weight:600;font-size:13px;margin-top:4px}
+.bs-bar{display:grid;grid-template-columns:70px 1fr 80px;align-items:center;gap:8px;font-size:11px;margin-bottom:6px}
+.bs-bar span:last-child{text-align:right}
+.bs-track{height:6px;border-radius:999px;position:relative}
+.bs-track i{position:absolute;top:50%;width:12px;height:12px;border-radius:50%;transform:translate(-50%,-50%)}
+.bs-words{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:6px 0;font-size:11.5px}
+.bs-words b{min-width:72px;font-size:11px}
+.bs-tag{padding:2px 9px;border-radius:999px;font-size:11px}
+.bs-empty{opacity:.6}
+.bs-sheet blockquote{margin:10px 0 0;padding:8px 0 8px 12px;border-left:3px solid}
+.bs-sheet blockquote p{margin:0 0 5px;font-size:12px}.bs-sheet blockquote p:first-child{font-size:15px}
+.bs-sheet .bs-sign{opacity:.85;font-size:11.5px}
+.bs-mocks{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px;align-items:stretch}
+.bs-mocks>div{position:relative;border-radius:8px;overflow:hidden;min-height:150px;box-shadow:0 1px 0 rgba(0,0,0,.06),0 0 0 1px rgba(0,0,0,.08)}
+.bs-mocks small{position:absolute;bottom:-1px;right:6px;font-size:9px;opacity:.7;color:inherit}
+.bs-card{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:16px;gap:10px}
+.bs-cardlogo svg,.bs-cardlogo img{width:100%;max-height:90px}
+.bs-cardtext{display:flex;flex-direction:column;font-size:11px;gap:2px}.bs-cardtext b{font-size:14px}
+.bs-post{padding:16px;display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:1/1;min-height:0!important}
+.bs-post p{font-size:16px;line-height:1.15;margin:8px 0}
+.bs-postdot{width:14px;height:14px;border-radius:50%}
+.bs-postcta{align-self:flex-start;font-size:11px;padding:4px 10px;border-radius:999px;font-weight:600}
+.bs-store{display:flex;flex-direction:column}
+.bs-awning{display:flex;height:26px}.bs-awning i{flex:1;border-bottom-left-radius:50% 60%;border-bottom-right-radius:50% 60%}
+.bs-signboard{flex:1;display:flex;align-items:center;justify-content:center;padding:12px 16px 18px}
+.bs-signboard svg,.bs-signboard img{max-width:100%;max-height:96px}
+.bs-foot{margin-top:22px;font-size:10px;opacity:.75;text-align:right}

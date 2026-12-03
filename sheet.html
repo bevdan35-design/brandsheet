@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head>
+<title>Brand sheet — BrandSheet</title>
+<meta name="robots" content="noindex" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="theme-color" content="#0B0B0C" />
+<link rel="icon" href="assets/brandsheet-mark.svg" type="image/svg+xml" />
+<meta property="og:title" content="BrandSheet — Your whole brand on one page (free)" />
+<meta property="og:description" content="Free brand kit builder for small businesses. Colors, fonts, logo, voice — checked for accessibility and ready to share. No sign-up." />
+<meta property="og:image" content="https://bevdan35-design.github.io/brandsheet/assets/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://bevdan35-design.github.io/brandsheet/assets/og-image.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" crossorigin="anonymous" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" />
+<link rel="stylesheet" href="css/app.css" />
+<link rel="stylesheet" href="css/sheet.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="./"><img src="assets/brandsheet-mark.svg" alt="" width="32" height="32" />BrandSheet</a>
+  <a class="btn btn-gold btn-sm" href="build.html">Make your own free</a>
+</div></header>
+
+<main id="main" class="sheet-page">
+  <div class="bar"><h1 id="sheet-title" style="font-size:28px;margin:0">Brand sheet</h1>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-sm" id="dl-png">Download PNG</button><button class="btn btn-sm" id="print">Print / PDF</button><button class="btn btn-sm" id="edit-copy">Edit a copy</button></div></div>
+  <div class="sheet-fit" id="sheet"></div>
+  <div class="card" id="sheet-error" hidden><h2>That link doesn't contain a readable brand sheet.</h2><p>It may have been cut off when it was copied. Ask the sender to copy the full link again, or <a href="build.html">build your own</a>.</p></div>
+</main>
+<div id="print-root"></div>
+<footer class="site-foot"><div class="wrap">
+  <span>Made by <a href="mailto:blacktitaniumstudios323@gmail.com">Black Titanium Studios</a> — a family-rooted creative studio for small businesses.</span>
+  <span class="muted">Free. No sign-up. Your kit stays in your browser.</span>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="vendor/lz-string.min.js"></script>
+<script src="vendor/html-to-image.js"></script>
+<script type="module" src="js/sheetpage.js"></script>
+</body></html>
